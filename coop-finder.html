@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Co-op finder, Simon Kang</title>
+<meta name="description" content="A Python web app that scores and tracks co-op job postings.">
+<meta name="theme-color" content="#F7EDD8">
+<link rel="canonical" href="https://nayasimon.github.io/My-Personal-Projects/coop-finder.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Co-op finder, Simon Kang">
+<meta property="og:description" content="A Python web app that scores and tracks co-op job postings.">
+<meta property="og:url" content="https://nayasimon.github.io/My-Personal-Projects/coop-finder.html">
+<meta property="og:image" content="https://nayasimon.github.io/My-Personal-Projects/images/coop-results.png">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/familjen-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="top" style="isolation: isolate; background-color: #F7EDD8; background-image: radial-gradient(circle, rgba(28, 59, 48, 0.24) 1.3px, transparent 1.6px); background-size: 32px 32px; background-position: 50% 0; color: #1C3B30; font-family: 'Familjen Grotesk', sans-serif; font-size: 18px; line-height: 1.55; overflow: clip">
+<nav aria-label="Main" style="position: sticky; top: 0; z-index: 10; pointer-events: none">
+<div style="max-width: 1120px; margin: 0 auto; padding: 18px 24px 8px">
+<a class="pill" href="index.html" style="display: inline-flex; align-items: center; gap: 10px; min-height: 28px; margin: 0; background-color: #F7EDD8; pointer-events: auto"><svg viewBox="0 0 20 20" aria-hidden="true" style="width: 16px; height: 16px" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10 H4 M9 4.500 L3.500 10 L9 15.500"></path></svg>Back to home</a>
+</div>
+</nav>
+<main>
+<header style="max-width: 1120px; margin: 0 auto; padding: 36px 24px 48px">
+<h1 class="q" style="width: fit-content; margin: 0; font-weight: 500; font-size: clamp(44px, 8vw, 96px); line-height: 1; letter-spacing: -0.045em">Co-op finder</h1>
+<p class="q" style="margin: 24px 0 0; max-width: 36ch; font-size: clamp(21px, 2.2vw, 26px); line-height: 1.4">A Python web app that scores and tracks <span style="white-space: nowrap">co-op</span> job postings.</p>
+</header>
+<section style="max-width: 1120px; margin: 0 auto; padding: 0 24px 88px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: flex-end">
+<img class="ph" src="images/coop-results.png" width="1066" height="540" alt="The co-op finder scoring two made-up sample jobs, with the matching skills C++ and SolidWorks listed" style="flex: 2 1 480px; min-width: 0; width: 100%; height: auto; border: 1px solid #A9B296; box-sizing: border-box">
+<div class="q" style="flex: 1 1 280px; min-width: 0"><dl style="margin: 0; width: 100%; font-family: 'DM Mono', monospace; font-size: 15px"><div style="display: flex; justify-content: space-between; gap: 20px; padding: 10px 0; border-top: 1px solid #A9B296"><dt>Language</dt><dd style="margin: 0; text-align: right">Python</dd></div><div style="display: flex; justify-content: space-between; gap: 20px; padding: 10px 0; border-top: 1px solid #A9B296"><dt>Interface</dt><dd style="margin: 0; text-align: right">Streamlit</dd></div><div style="display: flex; justify-content: space-between; gap: 20px; padding: 10px 0; border-top: 1px solid #A9B296"><dt>Database</dt><dd style="margin: 0; text-align: right">SQLite</dd></div><div style="display: flex; justify-content: space-between; gap: 20px; padding: 10px 0; border-top: 1px solid #A9B296"><dt>Testing</dt><dd style="margin: 0; text-align: right">unittest</dd></div><div style="display: flex; justify-content: space-between; gap: 20px; padding: 10px 0; border-top: 1px solid #A9B296"><dt>Optional</dt><dd style="margin: 0; text-align: right">Claude API</dd></div></dl></div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 0 24px 80px; display: flex; flex-wrap: wrap; gap: 20px 64px">
+<h2 class="q" style="flex: 1 1 260px; margin: 0; align-self: flex-start; font-weight: 500; font-size: 36px; line-height: 1.1; letter-spacing: -0.03em">What it does</h2>
+<div class="q" style="flex: 2.2 1 480px; min-width: 0"><ul style="list-style: none; margin: 0; padding: 0; font-size: 20px; line-height: 1.45"><li style="position: relative; padding: 0 0 12px 28px"><span aria-hidden="true" style="position: absolute; left: 0; top: 9px; width: 11px; height: 11px; border-radius: 50%; background: #CBDB4B; border: 1.5px solid #1C3B30; box-sizing: border-box"></span>Parses job postings and matches them against resume skills.</li><li style="position: relative; padding: 0 0 12px 28px"><span aria-hidden="true" style="position: absolute; left: 0; top: 9px; width: 11px; height: 11px; border-radius: 50%; background: #CBDB4B; border: 1.5px solid #1C3B30; box-sizing: border-box"></span>Ranks postings by match score and flags upcoming deadlines.</li><li style="position: relative; padding: 0 0 12px 28px"><span aria-hidden="true" style="position: absolute; left: 0; top: 9px; width: 11px; height: 11px; border-radius: 50%; background: #CBDB4B; border: 1.5px solid #1C3B30; box-sizing: border-box"></span>Stores applications, statuses and notes in a SQL database.</li><li style="position: relative; padding: 0 0 12px 28px"><span aria-hidden="true" style="position: absolute; left: 0; top: 9px; width: 11px; height: 11px; border-radius: 50%; background: #CBDB4B; border: 1.5px solid #1C3B30; box-sizing: border-box"></span>Filters, sorts and exports results to CSV.</li></ul><a class="lk" href="https://nayasimon-coop-job-matcher.streamlit.app/" style="display: inline-block; padding: 10px 0; margin-right: 28px; font-weight: 600">Open the live demo</a><a class="lk" href="https://github.com/Nayasimon/coop-job-matcher" style="display: inline-block; padding: 10px 0; margin-right: 28px; font-weight: 600">See the code</a></div>
+</section>
+<section style="max-width: 1120px; margin: 0 auto; padding: 0 24px 80px; display: flex; flex-wrap: wrap; gap: 20px 64px">
+<h2 class="q" style="flex: 1 1 260px; margin: 0; align-self: flex-start; font-weight: 500; font-size: 36px; line-height: 1.1; letter-spacing: -0.03em">Scoring algorithm</h2>
+<div class="q" style="flex: 2.2 1 480px; min-width: 0"><p style="margin: 8px 0 20px; padding: 14px 0 14px 20px; border-left: 8px solid #CBDB4B; font-family: 'DM Mono', monospace; font-size: clamp(16px, 1.7vw, 20px); line-height: 1.5">Score = skills found ÷ skills on resume × 100</p><p style="margin: 0 0 16px; max-width: 62ch">Regular expressions search the posting for each resume skill. A posting with 2 of 6 skills scores 33.</p></div>
+</section>
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px 28px"><h2 class="q" style="width: fit-content; margin: 0; font-weight: 500; font-size: 36px; line-height: 1.1; letter-spacing: -0.03em">User interface</h2></div><section style="max-width: 1120px; margin: 0 auto; padding: 0 24px 88px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 36px 32px"><figure style="margin: 0; min-width: 0"><img class="ph" src="images/coop-search.png" width="1440" height="960" loading="lazy" alt="The app’s main screen with a job search, filters and a deadline alert" style="display: block; object-fit: cover; width: 100%; aspect-ratio: 3 / 2; border: 1px solid #A9B296; box-sizing: border-box; object-position: 0 0"><figcaption class="q" style="margin-top: 12px; font-size: 17px; line-height: 1.4">Search, filter and batch scoring</figcaption></figure><figure style="margin: 0; min-width: 0"><img class="ph" src="images/coop-add.png" width="1440" height="960" loading="lazy" alt="The app’s form for adding a job posting" style="display: block; object-fit: cover; width: 100%; aspect-ratio: 3 / 2; border: 1px solid #A9B296; box-sizing: border-box; object-position: 0 0"><figcaption class="q" style="margin-top: 12px; font-size: 17px; line-height: 1.4">Posting input form</figcaption></figure></section>
+</main>
+<footer style="isolation: isolate; background-color: #1C3B30; color: #F7EDD8; border-top: 12px solid #CBDB4B">
+<div style="max-width: 1120px; margin: 0 auto; padding: 48px 24px 56px; display: flex; flex-wrap: wrap; gap: 16px 64px; align-items: baseline; justify-content: space-between">
+<p style="margin: 0; font-size: clamp(22px, 3vw, 32px); letter-spacing: -0.01em">Next: <a class="lk" href="vex.html" style="color: #F7EDD8">VEX robotics</a></p>
+<a class="lk" href="mailto:s85kang@uwaterloo.ca" style="color: #F7EDD8; padding: 12px 0">s85kang@uwaterloo.ca</a>
+</div>
+</footer>
+</div>
+</body>
+</html>
